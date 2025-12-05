@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Optionally set environment variables here when deploying via Netlify UI or API.
+# Do NOT commit real secrets to this file. Instead, add them in Netlify's project settings.
+# Example (keep commented):
+# [context.production.environment]
+#   GEMINI_API_KEY = "your_gemini_api_key_here"
